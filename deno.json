@@ -1,5 +1,6 @@
 {
   "tasks": {
+    "test": "deno test --watch -P=aoc",
     "day1:test": "deno test --watch -P=aoc day1",
     "day1": "deno run --watch -P=aoc day1/main.ts"
   },

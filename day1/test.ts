@@ -6,18 +6,18 @@ const load = createLoader(import.meta.url);
 
 const example = load("example");
 
-Deno.test("Example Password", function passwordTest() {
+Deno.test("Example Part 1 Password", function passwordTest() {
   assertEquals(
     getDoorPassword(example),
     3
   );
 });
 
-const input1 = load("input1");
+const input = load("input");
 
-Deno.test("Input 1 Password", function passwordTest() {
+Deno.test("Input Part 1 Password", function passwordTest() {
   assertEquals(
-    getDoorPassword(input1),
+    getDoorPassword(input),
     1081
   );
 });

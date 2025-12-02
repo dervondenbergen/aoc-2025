@@ -61,7 +61,6 @@ export function getDoorPassword(inputList: string): number {
 }
 
 if (import.meta.main) {
-  console.log("Password for Example Input is", getDoorPassword(load("example")));
-  console.log("Password for Input 1 is", getDoorPassword(load("input1")));
-  // console.log("Password for Input 2 is", getDoorPassword(load("input2")));
+  console.log("Password for Example Part 1 is", getDoorPassword(load("example")));
+  console.log("Password for Input Part 1 is", getDoorPassword(load("input")));
 }

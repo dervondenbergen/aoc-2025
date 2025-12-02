@@ -12,7 +12,7 @@ export function transform<T>(inputString: string, transformer: (line: string) =>
     .map(transformer);
 }
 
-export type InputFile = "example" | "input1" | "input2";
+export type InputFile = "example" | "input";
 
 /**
  * Create a loader for input files relative to the calling module's directory.
