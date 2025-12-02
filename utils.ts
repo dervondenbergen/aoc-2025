@@ -5,11 +5,18 @@
  * @param transformer - Function to transform each line
  * @returns Array of transformed lines
  */
-export function transform<T>(inputString: string, transformer: (line: string) => T): T[] {
+export function transform<T>(
+  inputString: string,
+  transformer: (line: string) => T,
+): T[] {
   return inputString
     .trim()
     .split("\n")
     .map(transformer);
+}
+
+export function sum(numbers: number[]): number {
+  return numbers.reduce((accumulator, value) => accumulator + value, 0);
 }
 
 export type InputFile = "example" | "input";
